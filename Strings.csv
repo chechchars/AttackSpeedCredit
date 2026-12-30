@@ -1,0 +1,11 @@
+ID;EN;CHS;CHT;JP;KO;DE;FR;ES;RU
+优化档位;Attack speed tier;优化档位;優化檔位;;;;;;
+基础:只优化持续攻击时的攻速。高级:额外优化索敌与转火过程,完全消除攻速损失。;Basic: optimizes sustained attack speed only. Advanced: also optimizes targeting and retargeting to remove attack speed loss.;基础:只优化持续攻击时的攻速。高级:额外优化索敌与转火过程,完全消除攻速损失。;基礎:只優化持續攻擊時的攻速。高級:額外優化索敵與轉火過程,完全消除攻速損失。;;;;;;
+关闭;Off;关闭;關閉;;;;;;
+基础;Basic;基础;基礎;;;;;;
+高级;Advanced;高级;高級;;;;;;
+正面优先;Frontal priority;正面优先;正面優先;;;;;;
+在相同距离内,优先索敌面向的目标,通过降低转身频率来保证持续开火。需要「优化档位」开启。;Prefers targets in front of the unit at similar range, reducing turns and keeping fire steady. Requires the attack speed tier to be enabled.;在相同距离内,优先索敌面向的目标,通过降低转身频率来保证持续开火。需要「优化档位」开启。;在相同距離內,優先索敵面向的目標,通過降低轉身頻率來保證持續開火。需要「優化檔位」開啟。;;;;;;
+防御塔转向加速;Tower turn boost;防御塔转向加速;防禦塔轉向加速;;;;;;
+防御塔在战斗中转向速度翻倍:8°/帧 → 16°/帧。需要「优化档位」开启。;Doubles tower turning speed in combat: 8°/frame → 16°/frame. Requires the attack speed tier to be enabled.;防御塔在战斗中转向速度翻倍:8°/帧 → 16°/帧。需要「优化档位」开启。;防禦塔在戰鬥中轉向速度翻倍:8°/幀 → 16°/幀。需要「優化檔位」開啟。;;;;;;
+攻速;Attack speed;攻速;攻速;;;;;;
